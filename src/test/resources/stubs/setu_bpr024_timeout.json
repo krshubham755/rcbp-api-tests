@@ -1,0 +1,51 @@
+{
+  "mappings": [
+    {
+      "name": "Setu bill fetch request - step 1 POST (BPR024/timeout path)",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/bills/fetch-request"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "status": 200,
+          "success": true,
+          "data": {
+            "refId": "ref-bpr024-001",
+            "status": "INITIATED"
+          }
+        }
+      }
+    },
+    {
+      "name": "Setu bill fetch result - BPR024 Timeout (delayed 11 seconds)",
+      "request": {
+        "method": "GET",
+        "url": "/api/v1/bills/ref-bpr024-001"
+      },
+      "response": {
+        "status": 200,
+        "fixedDelayMilliseconds": 11000,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "status": 200,
+          "success": false,
+          "data": {
+            "refId": "ref-bpr024-001",
+            "status": "FAILED"
+          },
+          "error": {
+            "code": "BPR024",
+            "message": "Request timed out. The biller did not respond in time. Please try again."
+          }
+        }
+      }
+    }
+  ]
+}

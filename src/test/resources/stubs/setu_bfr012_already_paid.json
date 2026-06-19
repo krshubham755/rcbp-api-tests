@@ -1,0 +1,50 @@
+{
+  "mappings": [
+    {
+      "name": "Setu bill fetch request - step 1 POST (BFR012 path)",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/bills/fetch-request"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "status": 200,
+          "success": true,
+          "data": {
+            "refId": "ref-bfr012-001",
+            "status": "INITIATED"
+          }
+        }
+      }
+    },
+    {
+      "name": "Setu bill fetch result - BFR012 No bill due (already paid)",
+      "request": {
+        "method": "GET",
+        "url": "/api/v1/bills/ref-bfr012-001"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "status": 200,
+          "success": false,
+          "data": {
+            "refId": "ref-bfr012-001",
+            "status": "NO_PAYMENT_DUE"
+          },
+          "error": {
+            "code": "BFR012",
+            "message": "No bill payment is due at this time. Your account is up to date."
+          }
+        }
+      }
+    }
+  ]
+}

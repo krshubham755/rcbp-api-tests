@@ -1,0 +1,50 @@
+{
+  "mappings": [
+    {
+      "name": "Setu bill fetch request - step 1 POST (BFR007 path)",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/bills/fetch-request"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "status": 200,
+          "success": true,
+          "data": {
+            "refId": "ref-bfr007-001",
+            "status": "INITIATED"
+          }
+        }
+      }
+    },
+    {
+      "name": "Setu bill fetch result - BFR007 Biller technical error (biller down)",
+      "request": {
+        "method": "GET",
+        "url": "/api/v1/bills/ref-bfr007-001"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "status": 200,
+          "success": false,
+          "data": {
+            "refId": "ref-bfr007-001",
+            "status": "FAILED"
+          },
+          "error": {
+            "code": "BFR007",
+            "message": "Biller is currently experiencing technical issues. Please try again later."
+          }
+        }
+      }
+    }
+  ]
+}

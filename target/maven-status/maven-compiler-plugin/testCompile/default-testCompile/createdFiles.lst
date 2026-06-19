@@ -1,0 +1,6 @@
+com/rcbp/tests/AuthTests.class
+com/rcbp/tests/PrepaidRechargeTests.class
+com/rcbp/tests/CreditCardPaymentTests.class
+com/rcbp/tests/BaseTest.class
+com/rcbp/tests/PostpaidPaymentTests.class
+com/rcbp/tests/ErrorCasesTests.class

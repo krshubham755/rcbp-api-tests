@@ -1,0 +1,55 @@
+{
+  "mappings": [
+    {
+      "name": "Setu bill fetch request - step 1 POST",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/bills/fetch-request"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "status": 200,
+          "success": true,
+          "data": {
+            "refId": "ref-success-001",
+            "status": "INITIATED"
+          }
+        }
+      }
+    },
+    {
+      "name": "Setu bill fetch result - step 2 GET (success, PAYMENT_DUE)",
+      "request": {
+        "method": "GET",
+        "url": "/api/v1/bills/ref-success-001"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "status": 200,
+          "success": true,
+          "data": {
+            "refId": "ref-success-001",
+            "status": "PAYMENT_DUE",
+            "amount": 1250.00,
+            "dueDate": "2024-12-31",
+            "customerName": "Test User",
+            "billerRefNum": "BRN-12345",
+            "additionalInfo": {
+              "billDate": "2024-12-01",
+              "billNumber": "BILL-2024-001",
+              "billPeriod": "December 2024"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

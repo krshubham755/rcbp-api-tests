@@ -1,0 +1,33 @@
+{
+  "mappings": [
+    {
+      "name": "Setu prepaid recharge - success",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/prepaid/recharge"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "status": 200,
+          "success": true,
+          "data": {
+            "refId": "ref-prepaid-001",
+            "status": "SUCCESS",
+            "operatorRefId": "OP-REF-123456",
+            "operatorTransactionId": "OP-TXN-789",
+            "message": "Recharge successful",
+            "plan": {
+              "amount": 299.00,
+              "validity": "28 days",
+              "description": "Unlimited calls + 2GB/day data"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

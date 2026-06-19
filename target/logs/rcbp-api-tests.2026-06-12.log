@@ -1,0 +1,114 @@
+2026-06-12 11:24:35.330 [main] INFO  com.rcbp.framework.config.TestConfig - Loaded configuration from config.properties
+2026-06-12 11:24:35.464 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:35.465 [main] INFO  com.rcbp.tests.PrepaidRechargeTests - === Test setup complete: PrepaidRechargeTests ===
+2026-06-12 11:24:35.467 [main] INFO  com.rcbp.flows.PrepaidFlow - PrepaidFlow — mobile=9876543210, billerId=airtel-prepaid, planId=plan-299, amount=299.0
+2026-06-12 11:24:35.467 [main] DEBUG com.rcbp.api.RechargeApi - GET recharge/fetch/operators/states
+2026-06-12 11:24:35.468 [main] WARN  com.rcbp.framework.auth.AuthHelper - No auth.token in config — generating synthetic JWT for mobile=9876543210
+2026-06-12 11:24:35.857 [main] INFO  com.rcbp.tests.PrepaidRechargeTests - === Test teardown complete: PrepaidRechargeTests ===
+2026-06-12 11:24:35.862 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:35.863 [main] INFO  com.rcbp.tests.PrepaidRechargeTests - === Test setup complete: PrepaidRechargeTests ===
+2026-06-12 11:24:35.913 [main] INFO  com.rcbp.tests.PrepaidRechargeTests - === Test teardown complete: PrepaidRechargeTests ===
+2026-06-12 11:24:35.916 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:35.916 [main] INFO  com.rcbp.tests.PrepaidRechargeTests - === Test setup complete: PrepaidRechargeTests ===
+2026-06-12 11:24:35.916 [main] INFO  com.rcbp.flows.PrepaidFlow - PrepaidFlow — mobile=9876543210, billerId=airtel-prepaid, planId=plan-299, amount=299.0
+2026-06-12 11:24:35.916 [main] DEBUG com.rcbp.api.RechargeApi - GET recharge/fetch/operators/states
+2026-06-12 11:24:35.916 [main] WARN  com.rcbp.framework.auth.AuthHelper - No auth.token in config — generating synthetic JWT for mobile=9876543210
+2026-06-12 11:24:35.923 [main] INFO  com.rcbp.tests.PrepaidRechargeTests - === Test teardown complete: PrepaidRechargeTests ===
+2026-06-12 11:24:35.925 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:35.925 [main] INFO  com.rcbp.tests.PrepaidRechargeTests - === Test setup complete: PrepaidRechargeTests ===
+2026-06-12 11:24:35.926 [main] INFO  com.rcbp.flows.PrepaidFlow - PrepaidFlow — mobile=9876543210, billerId=airtel-prepaid, planId=plan-299, amount=299.0
+2026-06-12 11:24:35.926 [main] DEBUG com.rcbp.api.RechargeApi - GET recharge/fetch/operators/states
+2026-06-12 11:24:35.926 [main] WARN  com.rcbp.framework.auth.AuthHelper - No auth.token in config — generating synthetic JWT for mobile=9876543210
+2026-06-12 11:24:35.931 [main] INFO  com.rcbp.tests.PrepaidRechargeTests - === Test teardown complete: PrepaidRechargeTests ===
+2026-06-12 11:24:35.937 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:35.937 [main] INFO  com.rcbp.tests.PostpaidPaymentTests - === Test setup complete: PostpaidPaymentTests ===
+2026-06-12 11:24:35.945 [main] INFO  com.rcbp.tests.PostpaidPaymentTests - === Test teardown complete: PostpaidPaymentTests ===
+2026-06-12 11:24:35.947 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:35.948 [main] INFO  com.rcbp.tests.PostpaidPaymentTests - === Test setup complete: PostpaidPaymentTests ===
+2026-06-12 11:24:35.948 [main] INFO  com.rcbp.flows.PostpaidFlow - PostpaidFlow — billerId=bescom-electricity
+2026-06-12 11:24:35.948 [main] DEBUG com.rcbp.api.CatalogueApi - GET billers — category=bills
+2026-06-12 11:24:35.948 [main] WARN  com.rcbp.framework.auth.AuthHelper - No auth.token in config — generating synthetic JWT for mobile=9876543210
+2026-06-12 11:24:35.961 [main] INFO  com.rcbp.tests.PostpaidPaymentTests - === Test teardown complete: PostpaidPaymentTests ===
+2026-06-12 11:24:35.964 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:35.964 [main] INFO  com.rcbp.tests.PostpaidPaymentTests - === Test setup complete: PostpaidPaymentTests ===
+2026-06-12 11:24:35.964 [main] INFO  com.rcbp.flows.PostpaidFlow - PostpaidFlow — billerId=bescom-electricity
+2026-06-12 11:24:35.965 [main] DEBUG com.rcbp.api.CatalogueApi - GET billers — category=bills
+2026-06-12 11:24:35.965 [main] WARN  com.rcbp.framework.auth.AuthHelper - No auth.token in config — generating synthetic JWT for mobile=9876543210
+2026-06-12 11:24:35.969 [main] INFO  com.rcbp.tests.PostpaidPaymentTests - === Test teardown complete: PostpaidPaymentTests ===
+2026-06-12 11:24:35.970 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:35.971 [main] INFO  com.rcbp.tests.PostpaidPaymentTests - === Test setup complete: PostpaidPaymentTests ===
+2026-06-12 11:24:35.971 [main] INFO  com.rcbp.flows.PostpaidFlow - PostpaidFlow — billerId=bescom-electricity
+2026-06-12 11:24:35.971 [main] DEBUG com.rcbp.api.CatalogueApi - GET billers — category=bills
+2026-06-12 11:24:35.971 [main] WARN  com.rcbp.framework.auth.AuthHelper - No auth.token in config — generating synthetic JWT for mobile=9876543210
+2026-06-12 11:24:35.976 [main] INFO  com.rcbp.tests.PostpaidPaymentTests - === Test teardown complete: PostpaidPaymentTests ===
+2026-06-12 11:24:35.978 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:35.978 [main] INFO  com.rcbp.tests.PostpaidPaymentTests - === Test setup complete: PostpaidPaymentTests ===
+2026-06-12 11:24:35.978 [main] DEBUG com.rcbp.api.BillsApi - POST bills/fetch (extended timeout) — billerId=bescom-electricity, category=bills
+2026-06-12 11:24:35.979 [main] WARN  com.rcbp.framework.auth.AuthHelper - No auth.token in config — generating synthetic JWT for mobile=9876543210
+2026-06-12 11:24:35.987 [main] INFO  com.rcbp.tests.PostpaidPaymentTests - === Test teardown complete: PostpaidPaymentTests ===
+2026-06-12 11:24:35.990 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:35.990 [main] INFO  com.rcbp.tests.ErrorCasesTests - === Test setup complete: ErrorCasesTests ===
+2026-06-12 11:24:35.990 [main] DEBUG com.rcbp.api.PaymentApi - POST webhook/payment-status
+2026-06-12 11:24:36.001 [main] INFO  com.rcbp.tests.ErrorCasesTests - === Test teardown complete: ErrorCasesTests ===
+2026-06-12 11:24:36.004 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:36.004 [main] INFO  com.rcbp.tests.ErrorCasesTests - === Test setup complete: ErrorCasesTests ===
+2026-06-12 11:24:36.004 [main] DEBUG com.rcbp.api.PaymentApi - POST webhook/setu
+2026-06-12 11:24:36.011 [main] INFO  com.rcbp.tests.ErrorCasesTests - === Test teardown complete: ErrorCasesTests ===
+2026-06-12 11:24:36.012 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:36.012 [main] INFO  com.rcbp.tests.ErrorCasesTests - === Test setup complete: ErrorCasesTests ===
+2026-06-12 11:24:36.012 [main] DEBUG com.rcbp.api.BillsApi - POST bills/fetch (extended timeout) — billerId=non-existent-biller-xyz, category=bills
+2026-06-12 11:24:36.012 [main] WARN  com.rcbp.framework.auth.AuthHelper - No auth.token in config — generating synthetic JWT for mobile=9876543210
+2026-06-12 11:24:36.019 [main] INFO  com.rcbp.tests.ErrorCasesTests - === Test teardown complete: ErrorCasesTests ===
+2026-06-12 11:24:36.022 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:36.022 [main] INFO  com.rcbp.tests.AuthTests - === Test setup complete: AuthTests ===
+2026-06-12 11:24:36.029 [main] INFO  com.rcbp.tests.AuthTests - === Test teardown complete: AuthTests ===
+2026-06-12 11:24:36.031 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:36.031 [main] INFO  com.rcbp.tests.AuthTests - === Test setup complete: AuthTests ===
+2026-06-12 11:24:36.031 [main] DEBUG com.rcbp.api.CatalogueApi - GET billers — category=bills
+2026-06-12 11:24:36.031 [main] WARN  com.rcbp.framework.auth.AuthHelper - No auth.token in config — generating synthetic JWT for mobile=9876543210
+2026-06-12 11:24:36.036 [main] INFO  com.rcbp.tests.AuthTests - === Test teardown complete: AuthTests ===
+2026-06-12 11:24:36.037 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:36.037 [main] INFO  com.rcbp.tests.AuthTests - === Test setup complete: AuthTests ===
+2026-06-12 11:24:36.042 [main] INFO  com.rcbp.tests.AuthTests - === Test teardown complete: AuthTests ===
+2026-06-12 11:24:36.045 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:36.045 [main] INFO  com.rcbp.tests.AuthTests - === Test setup complete: AuthTests ===
+2026-06-12 11:24:36.054 [main] INFO  com.rcbp.tests.AuthTests - === Test teardown complete: AuthTests ===
+2026-06-12 11:24:36.056 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:36.056 [main] INFO  com.rcbp.tests.AuthTests - === Test setup complete: AuthTests ===
+2026-06-12 11:24:36.061 [main] INFO  com.rcbp.tests.AuthTests - === Test teardown complete: AuthTests ===
+2026-06-12 11:24:36.062 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:36.063 [main] INFO  com.rcbp.tests.AuthTests - === Test setup complete: AuthTests ===
+2026-06-12 11:24:36.067 [main] INFO  com.rcbp.tests.AuthTests - === Test teardown complete: AuthTests ===
+2026-06-12 11:24:36.068 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:36.068 [main] INFO  com.rcbp.tests.AuthTests - === Test setup complete: AuthTests ===
+2026-06-12 11:24:36.076 [main] INFO  com.rcbp.tests.AuthTests - === Test teardown complete: AuthTests ===
+2026-06-12 11:24:36.079 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:36.079 [main] INFO  com.rcbp.tests.CreditCardPaymentTests - === Test setup complete: CreditCardPaymentTests ===
+2026-06-12 11:24:36.087 [main] INFO  com.rcbp.tests.CreditCardPaymentTests - === Test teardown complete: CreditCardPaymentTests ===
+2026-06-12 11:24:36.089 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:36.089 [main] INFO  com.rcbp.tests.CreditCardPaymentTests - === Test setup complete: CreditCardPaymentTests ===
+2026-06-12 11:24:36.089 [main] INFO  com.rcbp.flows.CreditCardFlow - CreditCardFlow — mobile=9876543210, billerId=hdfc-credit-card
+2026-06-12 11:24:36.089 [main] DEBUG com.rcbp.api.CatalogueApi - GET billers — category=creditCard
+2026-06-12 11:24:36.089 [main] WARN  com.rcbp.framework.auth.AuthHelper - No auth.token in config — generating synthetic JWT for mobile=9876543210
+2026-06-12 11:24:36.096 [main] INFO  com.rcbp.tests.CreditCardPaymentTests - === Test teardown complete: CreditCardPaymentTests ===
+2026-06-12 11:24:36.098 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:36.098 [main] INFO  com.rcbp.tests.CreditCardPaymentTests - === Test setup complete: CreditCardPaymentTests ===
+2026-06-12 11:24:36.098 [main] WARN  com.rcbp.framework.auth.AuthHelper - No auth.token in config — generating synthetic JWT for mobile=9876543210
+2026-06-12 11:24:36.104 [main] INFO  com.rcbp.tests.CreditCardPaymentTests - === Test teardown complete: CreditCardPaymentTests ===
+2026-06-12 11:24:36.106 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:36.106 [main] INFO  com.rcbp.tests.CreditCardPaymentTests - === Test setup complete: CreditCardPaymentTests ===
+2026-06-12 11:24:36.106 [main] DEBUG com.rcbp.api.BillsApi - POST bills/fetch (extended timeout) — billerId=hdfc-credit-card, category=creditCard
+2026-06-12 11:24:36.106 [main] WARN  com.rcbp.framework.auth.AuthHelper - No auth.token in config — generating synthetic JWT for mobile=9876543210
+2026-06-12 11:24:36.111 [main] INFO  com.rcbp.tests.CreditCardPaymentTests - === Test teardown complete: CreditCardPaymentTests ===
+2026-06-12 11:24:36.112 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:36.112 [main] INFO  com.rcbp.tests.CreditCardPaymentTests - === Test setup complete: CreditCardPaymentTests ===
+2026-06-12 11:24:36.112 [main] INFO  com.rcbp.flows.CreditCardFlow - CreditCardFlow — mobile=9876543210, billerId=hdfc-credit-card
+2026-06-12 11:24:36.112 [main] DEBUG com.rcbp.api.CatalogueApi - GET billers — category=creditCard
+2026-06-12 11:24:36.112 [main] WARN  com.rcbp.framework.auth.AuthHelper - No auth.token in config — generating synthetic JWT for mobile=9876543210
+2026-06-12 11:24:36.116 [main] INFO  com.rcbp.tests.CreditCardPaymentTests - === Test teardown complete: CreditCardPaymentTests ===
+2026-06-12 11:24:36.118 [main] DEBUG com.rcbp.framework.client.RcbpClient - RcbpClient initialised — baseUrl=http://localhost:8080
+2026-06-12 11:24:36.118 [main] INFO  com.rcbp.tests.CreditCardPaymentTests - === Test setup complete: CreditCardPaymentTests ===
+2026-06-12 11:24:36.118 [main] INFO  com.rcbp.flows.CreditCardFlow - CreditCardFlow — mobile=9876543210, billerId=hdfc-credit-card
+2026-06-12 11:24:36.118 [main] DEBUG com.rcbp.api.CatalogueApi - GET billers — category=creditCard
+2026-06-12 11:24:36.118 [main] WARN  com.rcbp.framework.auth.AuthHelper - No auth.token in config — generating synthetic JWT for mobile=9876543210
+2026-06-12 11:24:36.124 [main] INFO  com.rcbp.tests.CreditCardPaymentTests - === Test teardown complete: CreditCardPaymentTests ===

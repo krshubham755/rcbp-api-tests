@@ -1,0 +1,50 @@
+{
+  "mappings": [
+    {
+      "name": "Setu bill fetch request - step 1 POST (BFR002 path)",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/bills/fetch-request"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "status": 200,
+          "success": true,
+          "data": {
+            "refId": "ref-bfr002-001",
+            "status": "INITIATED"
+          }
+        }
+      }
+    },
+    {
+      "name": "Setu bill fetch result - BFR002 Consumer not found",
+      "request": {
+        "method": "GET",
+        "url": "/api/v1/bills/ref-bfr002-001"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "status": 200,
+          "success": false,
+          "data": {
+            "refId": "ref-bfr002-001",
+            "status": "FAILED"
+          },
+          "error": {
+            "code": "BFR002",
+            "message": "Consumer not found. Please check the account number and try again."
+          }
+        }
+      }
+    }
+  ]
+}
