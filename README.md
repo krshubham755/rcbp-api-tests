@@ -208,3 +208,4 @@ void myMockedTest() {
 4. **Order prefixes**: `BP-` for bills/creditCard, `RC-` for prepaid recharge.
 5. **Credit card mobile**: the mobile in `customerParams` MUST match the JWT user's mobile.
 6. **Webhook endpoints have no auth** — `POST /webhook/setu` and `/webhook/payment-status` must NOT be tested with auth assertions.
+# rcbp-api-tests
